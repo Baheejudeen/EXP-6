@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | BAHEEJUDEEN B| **Reg. No.:** |26005640 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |04/12/2026 | **Batch / Section:** |26ODJ166 |
 
 ---
 
@@ -46,8 +46,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 4. Always start each set of readings from the null position.
 
 ## CIRCUIT DIAGRAM
-
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="1500" height="1125" alt="WhatsApp Image 2026-12-04 at 8 27 08 PM" src="https://github.com/user-attachments/assets/bed50be2-fa3f-4102-82a2-a03ac70fbf90" />
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -56,14 +55,14 @@ In practice, a small residual voltage is observed at the null position due to ca
 Paste screenshots from the Virtual Lab showing the input voltage and frequency setting, the core position and the output voltage.
 
 ### A. Positive displacement of core
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 104459" src="https://github.com/user-attachments/assets/8808bc4b-a999-4733-9552-0c6be4ff56f1" />
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
+<img width="1920" height="1080" alt="Screenshot 2026-11-30 104512" src="https://github.com/user-attachments/assets/44385974-beef-42b2-854a-2b47cca45133" />
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
@@ -110,8 +109,7 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ## MODEL GRAPH
 
 ### Displacement vs output voltage (positive and negative directions)
-
-*[ Paste / draw the displacement vs output voltage graph here ]*
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/43a68a02-094c-43cd-bc47-ddc2467db6e9" />
 
 **Figure 4:** LVDT characteristics
 
